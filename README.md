@@ -8,36 +8,20 @@ Além da análise, o app também ensina: tem uma área de estudos com materiais 
 
 ## 📌 Sobre o projeto
 
-O SecureCheck é um projeto acadêmico desenvolvido em grupo na faculdade de Ciência da Computação.
+O SecureCheck Mini é um projeto acadêmico desenvolvido em grupo na faculdade de Ciência da Computação.
 
 - **Origem:** começou na UC de **Interação Humano-Computador (IHC)**, onde foi criado o protótipo de alta fidelidade no **Penpot**.
 - **Continuação:** neste semestre virou um **projeto de extensão**, com uma versão funcional do app, e foi **aprovado na plataforma de extensão**.
 - **Hoje:** o projeto é usado como base em outras UCs, e a ideia do grupo é continuar evoluindo o app.
-
----
-
-## ✨ Funcionalidades
-
-### 🔍 Análise com IA
-O usuário envia um **texto, arquivo ou print** e a IA (Google Gemini) analisa o conteúdo. O resultado aparece de forma simples, por cores:
-
-| Cor | Significado |
-|-----|-------------|
-| 🟢 **Verde** | Conteúdo parece seguro |
-| 🟡 **Amarelo** | Atenção, pode ser suspeito |
-| 🔴 **Vermelho** | Alto risco de golpe |
-
-### 📚 Estudos
-Cerca de **10 materiais** explicando os golpes digitais mais comuns e como se proteger deles.
 
 ### 🧠 Quiz
 Quiz com **5 temas**, com perguntas geradas por IA, para o usuário testar seus conhecimentos.
 
 ### ⚙️ Ajustes (Acessibilidade)
 - Modo escuro
-- Modo fácil
-- Texto maior
-- Alto contraste
+- Modo fácil (Em Desenvolvimento)
+- Texto maior (Em Desenvolvimento)
+- Alto contraste (Em Desenvolvimento)
 
 ---
 
