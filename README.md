@@ -1,6 +1,6 @@
-# 🛡️ SecureCheck
+# 🛡️ SecureCheck Mini
 
-**SecureCheck** é um aplicativo que ajuda as pessoas a se protegerem de golpes digitais. O usuário envia um texto, um arquivo ou um print de algo que achou suspeito (uma mensagem, um link, um e-mail) e o app, usando inteligência artificial, analisa o conteúdo e mostra se ele parece seguro ou não.
+**SecureCheck Mini** é um aplicativo que ajuda as pessoas a se protegerem de golpes digitais. O usuário envia um texto, um arquivo ou um print de algo que achou suspeito (uma mensagem, um link, um e-mail) e o app, usando inteligência artificial, analisa o conteúdo e mostra se ele parece seguro ou não.
 
 Além da análise, o app também ensina: tem uma área de estudos com materiais sobre golpes e um quiz para o usuário testar o que aprendeu.
 
