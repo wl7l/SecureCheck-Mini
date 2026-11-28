@@ -41,12 +41,7 @@ Quiz com **5 temas**, com perguntas geradas por IA, para o usuário testar seus 
 
 ---
 
-## 🖥️ Versões do app
-
-| Versão | Descrição |
-|--------|-----------|
-| **SecureCheck (Java)** | Aplicativo desktop em Java com interface gráfica, feito no IntelliJ, fiel ao protótipo do Penpot e com IA integrada. |
-| **SecureCheck Web (PWA)** | Versão web que pode ser acessada pelo navegador e instalada no celular. |
+## 🖥️
 | **SecureCheck Mini** | Versão reduzida em Java Swing, feita do zero para a UC de Algoritmos e Programação. Tem materiais, quiz e acessibilidade, mas não tem a análise com IA. |
 
 ---
@@ -97,22 +92,9 @@ Durante o quiz, o usuário marca uma alternativa e confirma. Aí a alternativa f
 - **Java** (interface gráfica / Java Swing)
 - **IntelliJ IDEA**
 - **Google Gemini** (inteligência artificial)
-- **Penpot** (protótipo)
-- **HTML, CSS e JavaScript** (versão PWA)
-- **Netlify** (hospedagem da versão web)
 - **YouTube e NotebookLM** (vídeos e audiobooks dos materiais)
 
 ---
-
-## ▶️ Como rodar (versão Java)
-
-1. Clone ou baixe este repositório.
-2. Abra a pasta do projeto no **IntelliJ IDEA**.
-3. Configure a sua **chave da API do Gemini** no local indicado no código.
-4. Execute a classe principal do projeto.
-5. Pronto, o SecureCheck vai abrir na tela inicial.
-
-> ⚠️ Não publique a sua chave da API em repositórios públicos.
 
 ## ▶️ Como rodar (SecureCheck Mini)
 
@@ -124,22 +106,6 @@ Durante o quiz, o usuário marca uma alternativa e confirma. Aí a alternativa f
 
 ---
 
-## 🗂️ Etapas do projeto
-
-Durante o desenvolvimento, o grupo passou pelas seguintes etapas:
-
-- Sprint 1
-- Persona
-- Mapa de empatia
-- Jornada do usuário
-- Proposta de valor
-- Protótipo no Penpot
-- Versão funcional em Java
-- Versão web (PWA)
-- SecureCheck Mini (Algoritmos e Programação)
-- Vídeo pitch
-
----
 
 ## 🎯 Objetivo
 
