@@ -12,6 +12,8 @@ O SecureCheck Mini é um app para ensinar a se proteger de golpes digitais de um
 
 O app funciona sem internet. Ela só é usada para abrir os vídeos e audiobooks.
 
+Para rodar, é preciso do Java 25 ou mais novo. O código fica na pasta `src` e o app abre pelo `Main.java`.
+
 ## Licença
 
 Projeto desenvolvido para fins acadêmicos.
